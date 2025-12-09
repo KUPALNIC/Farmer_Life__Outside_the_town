@@ -5,9 +5,11 @@
 - pygame
 
 Установка:
+
 pip install pygame
 
 Запуск:
+
 python3 src/main.py
 
 Ассеты:
